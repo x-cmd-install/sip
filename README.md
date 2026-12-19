@@ -14,13 +14,13 @@ x install sip
 
 ## Code insight
 
-Total: **354,726** lines of code across **624** files in the top 5 languages.
+Total: **354,738** lines of code across **624** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| C | 271,533 | 68,271 | 86,903 | 233 |
+| C | 271,526 | 68,268 | 86,900 | 233 |
 | Autoconf | 40,986 | 4,265 | 13,377 | 169 |
-| Python | 27,238 | 3,943 | 11,244 | 117 |
+| Python | 27,259 | 3,943 | 11,246 | 117 |
 | ReStructuredText | 10,777 | 0 | 4,889 | 17 |
 | CHeader | 4,035 | 1,563 | 1,718 | 88 |
 
@@ -31,22 +31,22 @@ Total: **354,726** lines of code across **624** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 65 · **Forks**: 25 · **Open issues**: 90 · **Contributors**: 11
+- **Stars**: 65 · **Forks**: 25 · **Open issues**: 91 · **Contributors**: 12
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 26 · **Open PRs**: 0 · **Closed issues**: 84 · **Open issues**: 6 · **Commits**: 3017
+- **Releases**: 0 · **Merged PRs**: 26 · **Open PRs**: 0 · **Closed issues**: 84 · **Open issues**: 7 · **Commits**: 3030
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 0 | 1 | 0 | 1 | 0 | 0 |
-| last60d | 2026-10-19 | 0 | 3 | 0 | 1 | 1 | 9 |
-| 90d | 2026-09-19 | 0 | 4 | 0 | 3 | 1 | 18 |
-| last180d | 2026-06-21 | 0 | 5 | 0 | 7 | 1 | 52 |
-| 360d | 2025-12-23 | 0 | 6 | 0 | 17 | 2 | 130 |
-| last720d | 2024-12-28 | 0 | 11 | 0 | 42 | 4 | 212 |
+| 30d | 2026-11-19 | 0 | 1 | 0 | 1 | 1 | 6 |
+| last60d | 2026-10-20 | 0 | 3 | 0 | 1 | 2 | 22 |
+| 90d | 2026-09-20 | 0 | 4 | 0 | 3 | 2 | 31 |
+| last180d | 2026-06-22 | 0 | 5 | 0 | 7 | 2 | 65 |
+| 360d | 2025-12-24 | 0 | 6 | 0 | 17 | 3 | 143 |
+| last720d | 2024-12-29 | 0 | 11 | 0 | 42 | 5 | 223 |
 
 ## Improve this data
 
@@ -57,4 +57,4 @@ Install metadata for sip lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261218.yml` · 2026-12-18T05:15:01Z._
+_Snapshot: `data/card/261219.yml` · 2026-12-19T05:01:25Z._
