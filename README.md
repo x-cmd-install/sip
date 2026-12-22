@@ -14,13 +14,13 @@ x install sip
 
 ## Code insight
 
-Total: **354,738** lines of code across **624** files in the top 5 languages.
+Total: **354,747** lines of code across **625** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | C | 271,526 | 68,268 | 86,900 | 233 |
 | Autoconf | 40,986 | 4,265 | 13,377 | 169 |
-| Python | 27,259 | 3,943 | 11,246 | 117 |
+| Python | 27,268 | 3,947 | 11,253 | 118 |
 | ReStructuredText | 10,777 | 0 | 4,889 | 17 |
 | CHeader | 4,035 | 1,563 | 1,718 | 88 |
 
@@ -35,18 +35,18 @@ Total: **354,738** lines of code across **624** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 26 · **Open PRs**: 0 · **Closed issues**: 84 · **Open issues**: 7 · **Commits**: 3030
+- **Releases**: 0 · **Merged PRs**: 26 · **Open PRs**: 0 · **Closed issues**: 84 · **Open issues**: 7 · **Commits**: 3033
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 0 | 1 | 0 | 1 | 1 | 4 |
-| last60d | 2026-10-22 | 0 | 3 | 0 | 1 | 2 | 19 |
-| 90d | 2026-09-22 | 0 | 4 | 0 | 3 | 2 | 30 |
-| last180d | 2026-06-24 | 0 | 5 | 0 | 7 | 2 | 61 |
-| 360d | 2025-12-26 | 0 | 6 | 0 | 17 | 3 | 143 |
-| last720d | 2024-12-31 | 0 | 11 | 0 | 42 | 5 | 223 |
+| 30d | 2026-11-22 | 0 | 1 | 0 | 1 | 1 | 7 |
+| last60d | 2026-10-23 | 0 | 3 | 0 | 1 | 2 | 22 |
+| 90d | 2026-09-23 | 0 | 4 | 0 | 3 | 2 | 33 |
+| last180d | 2026-06-25 | 0 | 5 | 0 | 7 | 2 | 64 |
+| 360d | 2025-12-27 | 0 | 6 | 0 | 17 | 3 | 146 |
+| last720d | 2025-01-01 | 0 | 11 | 0 | 42 | 5 | 225 |
 
 ## Improve this data
 
@@ -57,4 +57,4 @@ Install metadata for sip lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T05:28:11Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T06:41:10Z._
