@@ -41,12 +41,12 @@ Total: **354,747** lines of code across **625** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 0 | 1 | 0 | 1 | 1 | 7 |
-| last60d | 2026-10-23 | 0 | 3 | 0 | 1 | 2 | 22 |
-| 90d | 2026-09-23 | 0 | 4 | 0 | 3 | 2 | 33 |
-| last180d | 2026-06-25 | 0 | 5 | 0 | 7 | 2 | 64 |
-| 360d | 2025-12-27 | 0 | 6 | 0 | 17 | 3 | 146 |
-| last720d | 2025-01-01 | 0 | 11 | 0 | 42 | 5 | 225 |
+| 30d | 2026-11-23 | 0 | 1 | 0 | 1 | 1 | 7 |
+| last60d | 2026-10-24 | 0 | 3 | 0 | 1 | 1 | 22 |
+| 90d | 2026-09-24 | 0 | 4 | 0 | 3 | 2 | 33 |
+| last180d | 2026-06-26 | 0 | 5 | 0 | 7 | 2 | 64 |
+| 360d | 2025-12-28 | 0 | 6 | 0 | 17 | 3 | 146 |
+| last720d | 2025-01-02 | 0 | 11 | 0 | 41 | 5 | 224 |
 
 ## Improve this data
 
@@ -57,4 +57,4 @@ Install metadata for sip lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T06:41:10Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T06:05:18Z._
