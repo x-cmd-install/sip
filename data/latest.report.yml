@@ -7,7 +7,7 @@ about:
   latestVersion: ""
   latestRelease: ""
   latestPrerelease: ""
-  collectedAt: 2027-01-01T06:44:36Z
+  collectedAt: 2027-01-02T06:01:38Z
 timeline:
   created: 2024-02-09
   lastCommit: 2026-12-21
@@ -30,63 +30,63 @@ language:
 totalBytes: 14291700
 recent:
   last30d:
-    since: 2026-12-02
+    since: 2026-12-03
     release: 0
-    mergedPR: 1
-    openPR: 1
+    mergedPR: 2
+    openPR: 0
     closedIssue: 3
     openIssue: 0
     commit: 7
   last60d:
-    since: 2026-11-02
+    since: 2026-11-03
     release: 0
-    mergedPR: 2
-    openPR: 1
+    mergedPR: 3
+    openPR: 0
     closedIssue: 3
     openIssue: 0
     commit: 22
   last90d:
-    since: 2026-10-03
+    since: 2026-10-04
     release: 0
-    mergedPR: 4
-    openPR: 1
+    mergedPR: 5
+    openPR: 0
     closedIssue: 4
     openIssue: 1
     commit: 30
   last180d:
-    since: 2026-07-05
+    since: 2026-07-06
     release: 0
-    mergedPR: 5
-    openPR: 1
+    mergedPR: 6
+    openPR: 0
     closedIssue: 9
     openIssue: 1
     commit: 62
   last360d:
-    since: 2026-01-06
+    since: 2026-01-07
     release: 0
-    mergedPR: 6
-    openPR: 1
+    mergedPR: 7
+    openPR: 0
     closedIssue: 19
-    openIssue: 2
+    openIssue: 1
     commit: 145
   last720d:
-    since: 2025-01-11
+    since: 2025-01-12
     release: 0
-    mergedPR: 11
-    openPR: 1
+    mergedPR: 12
+    openPR: 0
     closedIssue: 43
     openIssue: 4
     commit: 222
 total:
   release: 0
-  mergedPR: 26
-  openPR: 1
+  mergedPR: 27
+  openPR: 0
   closedIssue: 86
   openIssue: 6
   commit: 3033
 ---
 path: /home/runner/.x-repo/github.com/Python-SIP/sip
-collectedAt: 2027-01-01T06:44:49Z
+collectedAt: 2027-01-02T06:01:53Z
 loc:
   C:
     code: 271526
